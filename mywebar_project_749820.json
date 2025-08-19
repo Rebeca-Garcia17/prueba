@@ -1,0 +1,103 @@
+{
+  "objects": [
+    {
+      "id": -467525100,
+      "object_list_id": 8,
+      "caption_tooltip": "Color 0xffffff, Intensidad 1",
+      "transform_pos_x": 3,
+      "transform_pos_y": 3,
+      "transform_pos_z": 0,
+      "transform_rot_x": 0,
+      "transform_rot_y": 0,
+      "transform_rot_z": 0,
+      "transform_rot_w": 0,
+      "transform_scale": 1,
+      "scene_template_transform": "",
+      "vars": {
+        "Color": "0xffffff",
+        "Intensity": "1"
+      },
+      "created_at": "2025-08-19T01:24:50.000000Z",
+      "updated_at": "2025-08-19T01:24:50.000000Z",
+      "transform_scale_x": 1,
+      "transform_scale_y": 1,
+      "transform_scale_z": 1,
+      "visible": true,
+      "object_list_version_id": 529,
+      "caption": "Color 0xffffff, Intensidad 1",
+      "captionLong": "Color 0xffffff, Intensidad 1\t(Luz Direccional)",
+      "behaviours": []
+    },
+    {
+      "id": -467525200,
+      "object_list_id": 12,
+      "caption_tooltip": "Color 0xffffff, Intensidad 1",
+      "transform_pos_x": 0,
+      "transform_pos_y": 0,
+      "transform_pos_z": 0,
+      "transform_rot_x": 0,
+      "transform_rot_y": 0,
+      "transform_rot_z": 0,
+      "transform_rot_w": 0,
+      "transform_scale": 1,
+      "scene_template_transform": "",
+      "vars": {
+        "Color": "0xffffff",
+        "Intensity": "1"
+      },
+      "created_at": "2025-08-19T01:24:50.000000Z",
+      "updated_at": "2025-08-19T01:24:50.000000Z",
+      "transform_scale_x": 1,
+      "transform_scale_y": 1,
+      "transform_scale_z": 1,
+      "visible": true,
+      "object_list_version_id": 533,
+      "caption": "Color 0xffffff, Intensidad 1",
+      "captionLong": "Color 0xffffff, Intensidad 1\t(Luz Ambiental)",
+      "behaviours": []
+    },
+    {
+      "id": -467525300,
+      "object_list_id": 2,
+      "caption_tooltip": "Alligator_A.glb",
+      "transform_pos_x": 0,
+      "transform_pos_y": 0,
+      "transform_pos_z": 0,
+      "transform_rot_x": 0,
+      "transform_rot_y": 0,
+      "transform_rot_z": 0,
+      "transform_rot_w": 0,
+      "transform_scale": 1,
+      "scene_template_transform": "",
+      "vars": {
+        "url": "https://user.cdn.mywebar.com/examples2022/Models/Animals&Pets/Alligator_A.glb?hash=9dc2d8f816f4df2dd85fb41b51bcc9a6&_=1755566615710"
+      },
+      "created_at": "2025-08-19T01:26:04.000000Z",
+      "updated_at": "2025-08-19T01:26:04.000000Z",
+      "transform_scale_x": 1,
+      "transform_scale_y": 1,
+      "transform_scale_z": 1,
+      "visible": true,
+      "object_list_version_id": 524,
+      "caption": "Alligator_A.glb",
+      "captionLong": "Alligator_A.glb\t(3D Model)",
+      "behaviours": [
+        {
+          "id": 2961244,
+          "behaviour_list_id": 7,
+          "page_object_id": -467525300,
+          "source_page_object_id": -467525300,
+          "vars": {
+            "Index": "0",
+            "Loop": "1",
+            "Stop_animation_on_last_frame": "1",
+            "Delay": "0"
+          },
+          "created_at": "2025-08-19T01:26:04.000000Z",
+          "updated_at": "2025-08-19T01:26:04.000000Z"
+        }
+      ]
+    }
+  ],
+  "isMywebarProject": true
+}
